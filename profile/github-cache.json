@@ -12,9 +12,9 @@
       "html_url": "https://github.com/devclub-nstru/component_library",
       "description": "Animated React components for Next.js, installable through the shadcn registry or the @devclubnst/ui CLI",
       "language": "TypeScript",
-      "stargazers_count": 15,
+      "stargazers_count": 16,
       "forks_count": 1,
-      "updated_at": "2026-10-26T04:55:31Z",
+      "updated_at": "2026-12-08T21:58:08Z",
       "topics": [
         "animation",
         "component-library",
