@@ -12,9 +12,9 @@
       "html_url": "https://github.com/devclub-nstru/component_library",
       "description": "Animated React components for Next.js, installable through the shadcn registry or the @devclubnst/ui CLI",
       "language": "TypeScript",
-      "stargazers_count": 16,
+      "stargazers_count": 17,
       "forks_count": 1,
-      "updated_at": "2026-12-08T21:58:08Z",
+      "updated_at": "2026-12-09T20:09:50Z",
       "topics": [
         "animation",
         "component-library",
@@ -26,17 +26,6 @@
         "typescript",
         "ui-components"
       ]
-    },
-    "Heyykrishnna/Dradix": {
-      "name": "Dradix",
-      "full_name": "Heyykrishnna/Dradix",
-      "html_url": "https://github.com/Heyykrishnna/Dradix",
-      "description": "Dradix - Developer Portfolio OS",
-      "language": "TypeScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "updated_at": "2026-11-18T11:38:15Z",
-      "topics": []
     },
     "Interview-chat": {
       "name": "Interview-chat",
@@ -58,6 +47,17 @@
         "privacy",
         "security"
       ]
+    },
+    "Heyykrishnna/Dradix": {
+      "name": "Dradix",
+      "full_name": "Heyykrishnna/Dradix",
+      "html_url": "https://github.com/Heyykrishnna/Dradix",
+      "description": "Dradix - Developer Portfolio OS",
+      "language": "TypeScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "updated_at": "2026-11-18T11:38:15Z",
+      "topics": []
     }
   }
 }
