@@ -6,27 +6,6 @@
     "following": 2
   },
   "repos": {
-    "devclub-nstru/component_library": {
-      "name": "component_library",
-      "full_name": "devclub-nstru/component_library",
-      "html_url": "https://github.com/devclub-nstru/component_library",
-      "description": "Animated React components for Next.js, installable through the shadcn registry or the @devclubnst/ui CLI",
-      "language": "TypeScript",
-      "stargazers_count": 17,
-      "forks_count": 1,
-      "updated_at": "2026-12-09T20:09:50Z",
-      "topics": [
-        "animation",
-        "component-library",
-        "gsap",
-        "nextjs",
-        "react",
-        "shadcn",
-        "tailwindcss",
-        "typescript",
-        "ui-components"
-      ]
-    },
     "Interview-chat": {
       "name": "Interview-chat",
       "full_name": "Heyykrishnna/Interview-chat",
@@ -58,6 +37,27 @@
       "forks_count": 0,
       "updated_at": "2026-11-18T11:38:15Z",
       "topics": []
+    },
+    "devclub-nstru/component_library": {
+      "name": "component_library",
+      "full_name": "devclub-nstru/component_library",
+      "html_url": "https://github.com/devclub-nstru/component_library",
+      "description": "Animated React components for Next.js, installable through the shadcn registry or the @devclubnst/ui CLI",
+      "language": "TypeScript",
+      "stargazers_count": 17,
+      "forks_count": 1,
+      "updated_at": "2026-12-09T20:09:50Z",
+      "topics": [
+        "animation",
+        "component-library",
+        "gsap",
+        "nextjs",
+        "react",
+        "shadcn",
+        "tailwindcss",
+        "typescript",
+        "ui-components"
+      ]
     }
   }
 }
